@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="https://kaloodinaz.github.io/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="shortcut icon" href="https://kaloodinaz.github.io/minesweeper-online/images/flag.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>지뢰찾기 - 온라인 게임 즐기기</title>
+<meta name="description" content="온라인에서 무료로 지뢰 찾기 게임을 즐겨보세요! 난이도를 자유롭게 조절할 수 있고, 세련된 인터페이스와 부드러운 게임 플레이를 자랑하는 이 고전 퍼즐 게임을 브라우저에서 즐기실 수 있습니다. 지뢰를 터뜨리지 않고 모든 안전한 칸을 찾아내려면 여러분의 논리와 전략이 필요할 거예요!">
+<link rel="stylesheet" href="https://kaloodinaz.github.io/minesweeper-online/main.css?v1.1">
+<link rel="canonical" href="https://kaloodinaz.github.io/minesweeper/" />
+<link rel="alternate" href="https://kaloodinaz.github.io/minesweeper-online/" hreflang="en" />
+<link rel="alternate" href="https://kaloodinaz.github.io/minesweeper/" hreflang="ko" />
+<link rel="alternate" href="https://kaloodinaz.github.io/minesweeper-online/" hreflang="x-default" />
+</head>
+<body>   
+<script>
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/sw.js')
+.then(registration => {console.log('Service Worker registered successfully:', registration);})
+.catch(error => {console.log('Error in Service Worker registration:', error);});});}
+</script>
+<div class="flex-container">
+<div class="game-board">
+<br>
+<table id="board"></table>
+</div>
+</div>
+<section id="footer">
+<div id="start"><img loading="eager" src="https://kaloodinaz.github.io/minesweeper-online/images/start.png"></div>
+<div id="size-btns">
+<div id="size-btns"><button id="size-9"><img loading="eager" src="https://kaloodinaz.github.io/minesweeper-online/images/easy.png"> 쉬움</button></div> 
+<div id="size-btns"><button id="size-16"><img loading="eager" src="https://kaloodinaz.github.io/minesweeper-online/images/medium.png"> 중간</button></div> 
+<div id="size-btns"><button id="size-30"><img loading="eager" src="https://kaloodinaz.github.io/minesweeper-online/images/hard.png"> 어려움</button></div>
+</div>
+<div id="clock"><em>"Shift 키를 누른 상태에서 클릭"</em></strong> to <img loading="eager" src="https://kaloodinaz.github.io/minesweeper-online/images/flag.png"></div>
+</section>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.0/jquery.min.js" integrity="sha512-Pa4Jto+LuCGBHy2/POQEbTh0reuoiEXQWXGn8S7aRlhcwpVkO8+4uoZVSOqUjdCsE+77oygfu2Tl+7qGHGIWsw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script defer src="https://kaloodinaz.github.io/minesweeper-online/cell.js?v1.1"></script>
+<script defer src="https://kaloodinaz.github.io/minesweeper-online/main.js?v1.1"></script>
+</body>
+</html>
